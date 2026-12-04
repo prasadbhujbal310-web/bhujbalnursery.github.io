@@ -1704,7 +1704,66 @@ header .container.navbar > .nav-btn {
 .view-all-plants a:hover {
   background: #0b5d3d;
   color: #fff !important;
+} 
+     .trust-section {
+  background: #f7faf8 !important;
+  padding: 55px 0 !important;
 }
+
+.trust-section .section-title {
+  text-align: center !important;
+  margin-bottom: 28px !important;
+}
+
+.trust-section .section-title h2 {
+  color: #083b2b !important;
+  font-size: 30px !important;
+  margin-bottom: 8px !important;
+}
+
+.trust-section .section-title p {
+  color: #666 !important;
+  font-size: 14px !important;
+}
+
+.trust-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 18px !important;
+}
+
+.trust-card {
+  background: #fff !important;
+  padding: 25px 18px !important;
+  text-align: center !important;
+  border-radius: 20px !important;
+  border: 1px solid #e5eee8 !important;
+  box-shadow: 0 8px 25px rgba(0,0,0,.08) !important;
+}
+
+.trust-icon {
+  font-size: 34px !important;
+  margin-bottom: 12px !important;
+}
+
+.trust-card h3 {
+  color: #083b2b !important;
+  font-size: 18px !important;
+  margin-bottom: 8px !important;
+}
+
+.trust-card p {
+  color: #666 !important;
+  font-size: 13px !important;
+  line-height: 1.6 !important;
+  margin: 0 !important;
+}
+
+@media (max-width: 768px) {
+  .trust-grid {
+    grid-template-columns: 1fr !important;
+  }
+}  
 </style> 
 </head>
 
@@ -2050,6 +2109,37 @@ Welcome to <strong>Bhujbal Nursery, Kashti</strong>. We offer premium quality Ma
   <a href="#plants">🌿 View All Plants</a>
 </div>
 </section>
+    <section class="trust-section">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>Why Choose Bhujbal Nursery?</h2>
+      <p>Trusted quality, healthy plants and expert plantation guidance.</p>
+    </div>
+
+    <div class="trust-grid">
+
+      <div class="trust-card">
+        <div class="trust-icon">🌱</div>
+        <h3>Healthy Plants</h3>
+        <p>Quality plants selected for healthy growth and successful plantation.</p>
+      </div>
+
+      <div class="trust-card">
+        <div class="trust-icon">🏆</div>
+        <h3>Since 1960</h3>
+        <p>Years of experience and trusted nursery service.</p>
+      </div>
+
+      <div class="trust-card">
+        <div class="trust-icon">✅</div>
+        <h3>Trusted Service</h3>
+        <p>Reliable guidance and support for your plantation needs.</p>
+      </div>
+
+    </div>
+  </div>
+</section>  
   <section id="plants"><div class="gallery-grid">
 
 <div class="gallery-item">
