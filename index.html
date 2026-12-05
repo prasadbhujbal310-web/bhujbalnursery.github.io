@@ -2460,6 +2460,52 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 </script>
+  <script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const slider = document.querySelector(".best-grid");
+  const cards = document.querySelectorAll(".best-grid .best-card");
+  const dots = document.querySelectorAll(".slider-dots .dot");
+
+  if (!slider || !cards.length || !dots.length) return;
+
+  function updateDots() {
+    const sliderCenter = slider.scrollLeft + (slider.clientWidth / 2);
+
+    let activeIndex = 0;
+    let closestDistance = Infinity;
+
+    cards.forEach(function (card, index) {
+      const cardCenter = card.offsetLeft + (card.offsetWidth / 2);
+      const distance = Math.abs(sliderCenter - cardCenter);
+
+      if (distance < closestDistance) {
+        closestDistance = distance;
+        activeIndex = index;
+      }
+    });
+
+    dots.forEach(function (dot, index) {
+      dot.classList.toggle("active", index === activeIndex);
+    });
+  }
+
+  slider.addEventListener("scroll", updateDots);
+
+  dots.forEach(function (dot, index) {
+    dot.addEventListener("click", function () {
+      cards[index].scrollIntoView({
+        behavior: "smooth",
+        block: "nearest",
+        inline: "center"
+      });
+    });
+  });
+
+  updateDots();
+
+});
+  </script>
 <a href="https://wa.me/919309434693?text=Hello%20Bhujbal%20Nursery,%20I%20want%20to%20get%20a%20quote."
    class="floating-quote">
   💬 Get Quote
