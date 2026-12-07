@@ -1979,6 +1979,55 @@ header {
     font-size: 18px !important;
   }
 }  
+      /* ===== GOVERNMENT HIGHLIGHTS ===== */
+
+.government-highlights {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 14px !important;
+  margin-top: 18px !important;
+}
+
+.government-mini {
+  background: #f7faf8 !important;
+  border: 1px solid #e5eee8 !important;
+  border-radius: 16px !important;
+  padding: 18px 12px !important;
+  text-align: center !important;
+  transition: 0.25s ease !important;
+}
+
+.government-mini span {
+  display: block !important;
+  font-size: 25px !important;
+  margin-bottom: 8px !important;
+}
+
+.government-mini strong {
+  display: block !important;
+  color: #083b2b !important;
+  font-size: 14px !important;
+  margin-bottom: 5px !important;
+}
+
+.government-mini small {
+  display: block !important;
+  color: #777 !important;
+  font-size: 11px !important;
+  line-height: 1.4 !important;
+}
+
+.government-mini:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: 0 8px 20px rgba(0,0,0,.08) !important;
+}
+
+@media (max-width: 768px) {
+  .government-highlights {
+    grid-template-columns: 1fr !important;
+    margin: 18px 15px 0 !important;
+  }
+} 
 </style> 
 </head>
 
@@ -2345,6 +2394,27 @@ Welcome to <strong>Bhujbal Nursery, Kashti</strong>. We offer premium quality Ma
       </div>
     </div>
 
+    <div class="government-highlights">
+
+  <div class="government-mini">
+    <span>🏛️</span>
+    <strong>Government Tenders</strong>
+    <small>Tender supply experience</small>
+  </div>
+
+  <div class="government-mini">
+    <span>🌱</span>
+    <strong>Plant Supply</strong>
+    <small>Quality plants for projects</small>
+  </div>
+
+  <div class="government-mini">
+    <span>🤝</span>
+    <strong>Institutional Service</strong>
+    <small>Reliable project support</small>
+  </div>
+
+</div>
   </div>
 </section>
     <section class="trust-section">
