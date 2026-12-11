@@ -2667,6 +2667,52 @@ header {
   }
 
 } 
+       <style>
+/* ===== DESKTOP NAVIGATION FIX ===== */
+
+@media (min-width: 769px) {
+
+  header nav {
+    display: block !important;
+    position: static !important;
+    background: transparent !important;
+    padding: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    width: auto !important;
+  }
+
+  header nav ul {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 8px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+  }
+
+  header nav ul li {
+    display: block !important;
+    width: auto !important;
+  }
+
+  header nav ul li a {
+    display: block !important;
+    width: auto !important;
+    padding: 10px 12px !important;
+    background: transparent !important;
+    color: #0b5d3d !important;
+    font-size: 13px !important;
+    white-space: nowrap !important;
+  }
+
+  header .menu-toggle {
+    display: none !important;
+  }
+
+}
+</style>
 </style> 
 </head>
 
