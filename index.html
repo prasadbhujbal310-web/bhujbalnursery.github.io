@@ -2778,7 +2778,32 @@ header {
     font-size: 11px !important;
   }
 
+}/* ===== FINAL MOBILE HEADER ===== */
+
+@media (max-width: 768px) {
+
+  header .container.navbar {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    position: relative !important;
+  }
+
+  header .container.navbar > nav {
+    display: none !important;
+  }
+
+  header .container.navbar > .menu-toggle {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative !important;
+    margin-left: auto !important;
+    z-index: 10001 !important;
+  }
+
 }
+       
 </style>
 </style> 
 </head>
